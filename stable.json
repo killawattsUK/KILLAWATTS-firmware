@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "product": "KILLAWATTS_35_PRO",
+  "available": false,
+  "version": "0.0.0",
+  "release_tag": "",
+  "firmware_url": "",
+  "sha256": "",
+  "size": 0,
+  "min_bootloader": "",
+  "release_notes": "No stable firmware release has been published yet."
+}
